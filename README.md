@@ -11,7 +11,7 @@ A photoelectric smoke detector built around a **Wheatstone bridge** circuit. By 
 Watch the full project explanation and demonstration: **[Watch Project Video](YOUR_VIDEO_LINK_HERE)**
 
 ## Poster & Circuit Diagram
-![Wheatstone Bridge Smoke Detector Poster](assets/poster.png)
+![Wheatstone Bridge Smoke Detector Poster](poster.jpg)
 
 ## Components Used
 - 2 × LDR sensors (1 smoke-sensing LDR, 1 shielded reference LDR)
