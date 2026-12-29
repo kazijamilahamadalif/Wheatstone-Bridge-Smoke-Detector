@@ -8,7 +8,7 @@
 A photoelectric smoke detector built around a **Wheatstone bridge** circuit. By comparing light intensity at a smoke-exposed sensor against a shielded reference sensor, the circuit detects resistance changes caused by smoke and triggers an audible alarm.
 
 ## Video Walkthrough
-Watch the full project explanation and demonstration: **[Watch Project Video]([YOUR_VIDEO_LINK_HERE](https://drive.google.com/file/d/1L5-3I5SdGcYj_chDL5SweeC7FnMrYQZf/view?usp=sharing))**
+Watch the full project explanation and demonstration: **[Watch Project Video](https://drive.google.com/file/d/1L5-3I5SdGcYj_chDL5SweeC7FnMrYQZf/view?usp=sharing)**
 
 ## Poster & Circuit Diagram
 ![Wheatstone Bridge Smoke Detector Poster](poster.jpg)
